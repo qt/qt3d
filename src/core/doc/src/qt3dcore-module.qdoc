@@ -4,6 +4,7 @@
 /*!
     \module Qt3DCore
     \title Qt 3D Core C++ Classes
+    \meta {toc}{nonessential}
     \keyword Qt 3D Core
     \brief The Qt 3D module contains functionality to support near-realtime simulation systems.
     \since 5.7
@@ -32,6 +33,7 @@
 /*!
    \qmlmodule Qt3D.Core 2.\QtMinorVersion
    \title Qt 3D Core QML Types
+   \meta {toc}{nonessential}
    \ingroup qmlmodules
    \ingroup qt3d-qmlmodules
    \since 5.7

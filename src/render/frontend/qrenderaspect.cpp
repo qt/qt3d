@@ -249,6 +249,7 @@ using namespace Qt3DCore;
 /*!
     \namespace Qt3DRender::Render
     \inmodule Qt3DRender
+    \meta {toc}{nonessential}
 
     \brief Namespace used for accessing the classes
     Renderer and QRenderPlugin.

@@ -5,6 +5,7 @@
    \qmlmodule QtQuick.Scene3D 2.\QtMinorVersion
    \preliminary
    \title Qt 3D Scene3D QML Types
+   \meta {toc}{nonessential}
    \ingroup qmlmodules
    \ingroup qt3d-qmlmodules-preliminary
    \modulestate Deprecated

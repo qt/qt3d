@@ -4,6 +4,7 @@
 /*!
     \module Qt3DExtras
     \title Qt 3D Extras C++ Classes
+    \meta {toc}{nonessential}
     \keyword Qt 3D Extras
     \preliminary
     \modulestate Deprecated
@@ -84,6 +85,7 @@
 /*!
    \qmlmodule Qt3D.Extras 2.\QtMinorVersion
    \title Qt 3D Extras QML Types
+   \meta {toc}{nonessential}
    \preliminary
    \modulestate Deprecated
    \deprecated [6.8]

@@ -5,6 +5,7 @@
 /*!
     \module Qt3DAnimation
     \title Qt 3D Animation C++ Classes
+    \meta {toc}{nonessential}
     \preliminary
     \modulestate Deprecated
     \deprecated [6.8]
@@ -196,6 +197,7 @@
 /*!
    \qmlmodule Qt3D.Animation 2.\QtMinorVersion
    \title Qt 3D Qt3DAnimation QML Types
+   \meta {toc}{nonessential}
    \preliminary
    \modulestate Deprecated
    \deprecated [6.8]

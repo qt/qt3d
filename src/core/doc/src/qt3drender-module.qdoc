@@ -4,6 +4,7 @@
 /*!
     \module Qt3DRender
     \title Qt 3D Render C++ Classes
+    \meta {toc}{nonessential}
     \brief The Qt 3D Render module contains functionality to support 2D and 3D
            rendering using Qt 3D.
     \since 5.7
@@ -90,6 +91,7 @@
 /*!
    \qmlmodule Qt3D.Render 2.\QtMinorVersion
    \title Qt 3D Render QML Types
+   \meta {toc}{nonessential}
    \since 5.7
    \modulestate Deprecated
    \deprecated [6.8]

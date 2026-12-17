@@ -4,6 +4,7 @@
 /*!
     \module Qt3DLogic
     \title Qt 3D Logic C++ Classes
+    \meta {toc}{nonessential}
     \keyword Qt 3D Logic
     \since 5.7
     \modulestate Deprecated
@@ -41,6 +42,7 @@
 /*!
    \qmlmodule Qt3D.Logic 2.\QtMinorVersion
    \title Qt 3D Logic QML Types
+   \meta {toc}{nonessential}
    \since 5.7
    \modulestate Deprecated
    \deprecated [6.8]

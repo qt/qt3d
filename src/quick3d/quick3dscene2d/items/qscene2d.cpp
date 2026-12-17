@@ -22,6 +22,7 @@ using namespace Qt3DCore;
 /*!
     \namespace Qt3DRender::Quick
     \inmodule Qt3DScene2D
+    \meta {toc}{nonessential}
     \brief Internal namespace to import QML types.
 */
 

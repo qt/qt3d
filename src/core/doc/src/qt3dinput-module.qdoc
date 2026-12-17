@@ -4,6 +4,7 @@
 /*!
     \module Qt3DInput
     \title Qt 3D Input C++ Classes
+    \meta {toc}{nonessential}
     \brief The Qt 3D Input module provides classes for handling user input in
            applications using Qt3D.
     \since 5.7
@@ -39,6 +40,7 @@
 /*!
    \qmlmodule Qt3D.Input 2.\QtMinorVersion
    \title Qt 3D Input QML Types
+   \meta {toc}{nonessential}
    \since 5.7
    \modulestate Deprecated
    \deprecated [6.8]

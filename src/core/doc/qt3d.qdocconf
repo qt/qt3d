@@ -28,17 +28,17 @@ qhp.Qt3D.subprojects.manual.type = manual
 
 qhp.Qt3D.subprojects.examples.title      = Examples
 qhp.Qt3D.subprojects.examples.indexTitle = Qt 3D Examples
-qhp.Qt3D.subprojects.examples.selectors  = doc:example
+qhp.Qt3D.subprojects.examples.selectors  = example
 qhp.Qt3D.subprojects.examples.sortPages  = true
 
 qhp.Qt3D.subprojects.classes.title      = C++ Classes
 qhp.Qt3D.subprojects.classes.indexTitle = Qt 3D C++ Classes
-qhp.Qt3D.subprojects.classes.selectors  = class doc:headerfile
+qhp.Qt3D.subprojects.classes.selectors  = class headerfile namespace
 qhp.Qt3D.subprojects.classes.sortPages  = true
 
 qhp.Qt3D.subprojects.qmltypes.title      = QML Types
 qhp.Qt3D.subprojects.qmltypes.indexTitle = Qt 3D QML Types
-qhp.Qt3D.subprojects.qmltypes.selectors  = qmlclass
+qhp.Qt3D.subprojects.qmltypes.selectors  = qmltype
 qhp.Qt3D.subprojects.qmltypes.sortPages  = true
 
 tagfile                 = qt3d.tags
