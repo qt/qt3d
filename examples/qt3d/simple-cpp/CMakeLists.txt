@@ -4,8 +4,6 @@
 cmake_minimum_required(VERSION 3.16)
 project(simple-cpp LANGUAGES CXX)
 
-set(CMAKE_AUTOMOC ON)
-
 if(NOT DEFINED INSTALL_EXAMPLESDIR)
     set(INSTALL_EXAMPLESDIR "examples")
 endif()
@@ -13,6 +11,8 @@ endif()
 set(INSTALL_EXAMPLEDIR "${INSTALL_EXAMPLESDIR}")
 
 find_package(Qt6 REQUIRED COMPONENTS 3DCore 3DExtras 3DInput 3DRender Core Gui)
+
+qt_standard_project_setup()
 
 qt_add_executable(simple-cpp
     main.cpp
@@ -24,13 +24,13 @@ set_target_properties(simple-cpp PROPERTIES
     MACOSX_BUNDLE TRUE
 )
 
-target_link_libraries(simple-cpp PUBLIC
-    Qt::3DCore
-    Qt::3DExtras
-    Qt::3DInput
-    Qt::3DRender
-    Qt::Core
-    Qt::Gui
+target_link_libraries(simple-cpp PRIVATE
+    Qt6::3DCore
+    Qt6::3DExtras
+    Qt6::3DInput
+    Qt6::3DRender
+    Qt6::Core
+    Qt6::Gui
 )
 
 install(TARGETS simple-cpp

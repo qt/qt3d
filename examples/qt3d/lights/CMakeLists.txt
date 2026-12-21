@@ -4,8 +4,6 @@
 cmake_minimum_required(VERSION 3.16)
 project(lights LANGUAGES CXX)
 
-set(CMAKE_AUTOMOC ON)
-
 if(NOT DEFINED INSTALL_EXAMPLESDIR)
     set(INSTALL_EXAMPLESDIR "examples")
 endif()
@@ -13,6 +11,8 @@ endif()
 set(INSTALL_EXAMPLEDIR "${INSTALL_EXAMPLESDIR}")
 
 find_package(Qt6 REQUIRED COMPONENTS 3DCore 3DInput 3DQuick 3DQuickExtras 3DRender Core Gui Qml Quick)
+
+qt_standard_project_setup()
 
 qt_add_executable(lights
     main.cpp
@@ -23,16 +23,16 @@ set_target_properties(lights PROPERTIES
     MACOSX_BUNDLE TRUE
 )
 
-target_link_libraries(lights PUBLIC
-    Qt::3DCore
-    Qt::3DInput
-    Qt::3DQuick
-    Qt::3DQuickExtras
-    Qt::3DRender
-    Qt::Core
-    Qt::Gui
-    Qt::Qml
-    Qt::Quick
+target_link_libraries(lights PRIVATE
+    Qt6::3DCore
+    Qt6::3DInput
+    Qt6::3DQuick
+    Qt6::3DQuickExtras
+    Qt6::3DRender
+    Qt6::Core
+    Qt6::Gui
+    Qt6::Qml
+    Qt6::Quick
 )
 
 # Resources:
@@ -42,7 +42,7 @@ set(lights_resource_files
     "main.qml"
 )
 
-qt6_add_resources(lights "lights"
+qt_add_resources(lights "lights"
     PREFIX
         "/"
     FILES
@@ -57,7 +57,7 @@ set(obj_resource_files
     "../exampleresources/assets/obj/trefoil.obj"
 )
 
-qt6_add_resources(lights "obj"
+qt_add_resources(lights "obj"
     PREFIX
         "/"
     BASE
@@ -66,7 +66,7 @@ qt6_add_resources(lights "obj"
         ${obj_resource_files}
 )
 
-qt6_add_big_resources(big_resources ../exampleresources/textures.qrc)
+qt_add_big_resources(big_resources ../exampleresources/textures.qrc)
 target_sources(lights PRIVATE ${big_resources})
 
 install(TARGETS lights
