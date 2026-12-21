@@ -4,8 +4,6 @@
 cmake_minimum_required(VERSION 3.16)
 project(wireframe LANGUAGES CXX)
 
-set(CMAKE_AUTOMOC ON)
-
 if(NOT DEFINED INSTALL_EXAMPLESDIR)
     set(INSTALL_EXAMPLESDIR "examples")
 endif()
@@ -13,6 +11,8 @@ endif()
 set(INSTALL_EXAMPLEDIR "${INSTALL_EXAMPLESDIR}")
 
 find_package(Qt6 REQUIRED COMPONENTS 3DCore 3DInput 3DQuick 3DQuickExtras 3DRender Core Gui Qml Quick)
+
+qt_standard_project_setup()
 
 qt_add_executable(wireframe
     main.cpp
@@ -23,16 +23,16 @@ set_target_properties(wireframe PROPERTIES
     MACOSX_BUNDLE TRUE
 )
 
-target_link_libraries(wireframe PUBLIC
-    Qt::3DCore
-    Qt::3DInput
-    Qt::3DQuick
-    Qt::3DQuickExtras
-    Qt::3DRender
-    Qt::Core
-    Qt::Gui
-    Qt::Qml
-    Qt::Quick
+target_link_libraries(wireframe PRIVATE
+    Qt6::3DCore
+    Qt6::3DInput
+    Qt6::3DQuick
+    Qt6::3DQuickExtras
+    Qt6::3DRender
+    Qt6::Core
+    Qt6::Gui
+    Qt6::Qml
+    Qt6::Quick
 )
 
 # Resources:
@@ -47,7 +47,7 @@ set(wireframe_resource_files
     "shaders/robustwireframe.vert"
 )
 
-qt6_add_resources(wireframe "wireframe"
+qt_add_resources(wireframe "wireframe"
     PREFIX
         "/"
     FILES
@@ -62,7 +62,7 @@ set(obj_resource_files
     "../exampleresources/assets/obj/trefoil.obj"
 )
 
-qt6_add_resources(wireframe "obj"
+qt_add_resources(wireframe "obj"
     PREFIX
         "/"
     BASE

@@ -4,8 +4,6 @@
 cmake_minimum_required(VERSION 3.16)
 project(controls LANGUAGES CXX)
 
-set(CMAKE_AUTOMOC ON)
-
 if(NOT DEFINED INSTALL_EXAMPLESDIR)
     set(INSTALL_EXAMPLESDIR "examples")
 endif()
@@ -13,6 +11,8 @@ endif()
 set(INSTALL_EXAMPLEDIR "${INSTALL_EXAMPLESDIR}")
 
 find_package(Qt6 REQUIRED COMPONENTS 3DRender Core Gui Qml Quick)
+
+qt_standard_project_setup()
 
 qt_add_executable(controls
     main.cpp
@@ -23,12 +23,12 @@ set_target_properties(controls PROPERTIES
     MACOSX_BUNDLE TRUE
 )
 
-target_link_libraries(controls PUBLIC
-    Qt::3DRender
-    Qt::Core
-    Qt::Gui
-    Qt::Qml
-    Qt::Quick
+target_link_libraries(controls PRIVATE
+    Qt6::3DRender
+    Qt6::Core
+    Qt6::Gui
+    Qt6::Qml
+    Qt6::Quick
 )
 
 # Resources:
@@ -38,7 +38,7 @@ set(controls_resource_files
     "main.qml"
 )
 
-qt6_add_resources(controls "controls"
+qt_add_resources(controls "controls"
     PREFIX
         "/"
     FILES
